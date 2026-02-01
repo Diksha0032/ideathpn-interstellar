@@ -112,10 +112,10 @@ export default function Landing() {
           className="absolute inset-0 z-0 flex items-center justify-center opacity-20 pointer-events-none"
         >
           <div className="w-[800px] h-[800px] rounded-full border border-primary/20 animate-[spin_60s_linear_infinite]" 
-               style={{ boxShadow: '0 0 60px rgba(255, 215, 0, 0.15)' }} />
+               style={{ boxShadow: '0 0 60px rgba(107, 197, 210, 0.15)' }} />
           <div className="absolute w-[600px] h-[600px] border border-primary/10 rotate-45 animate-[spin_40s_linear_infinite_reverse]" />
           <div className="absolute w-[400px] h-[400px] rounded-full border border-primary/30 animate-[pulse_4s_ease-in-out_infinite]" 
-               style={{ boxShadow: '0 0 40px rgba(255, 215, 0, 0.2)' }} />
+               style={{ boxShadow: '0 0 40px rgba(139, 92, 246, 0.2)' }} />
         </motion.div>
 
         {/* 3D Floating Shapes */}
@@ -154,6 +154,7 @@ export default function Landing() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, ease: "easeOut" }}
+            className="pt-24"
           >
             <h2 className="text-primary font-bold tracking-[0.3em] text-sm md:text-base uppercase mb-8">
               October 25-27, 2025 • Global Virtual
@@ -202,7 +203,7 @@ export default function Landing() {
             className="flex flex-col sm:flex-row items-center justify-center gap-6"
           >
             <a href="/api/login">
-              <Button size="lg" className="volumetric-btn h-14 px-10 rounded-full bg-gradient-to-r from-primary to-[#FDB931] text-black hover:bg-[#FDB931] hover:scale-105 transition-all duration-300 font-bold text-lg">
+              <Button size="lg" className="volumetric-btn h-14 px-10 rounded-full bg-gradient-to-r from-primary to-secondary text-white hover:scale-105 transition-all duration-300 font-bold text-lg mb-12">
                 Register Now
               </Button>
             </a>
@@ -212,15 +213,7 @@ export default function Landing() {
           </motion.div>
         </div>
         
-        {/* Scroll Indicator */}
-        <motion.div 
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/30"
-        >
-          <div className="w-[1px] h-16 bg-gradient-to-b from-transparent via-primary to-transparent mx-auto mb-2" />
-          <span className="text-[10px] tracking-widest uppercase">Scroll</span>
-        </motion.div>
+        {/* Scroll Indicator REMOVED as per request */}
       </div>
 
       {/* Stats Section */}
@@ -259,7 +252,7 @@ export default function Landing() {
               viewport={{ once: true }}
             >
               <span className="text-primary text-sm font-bold tracking-[0.3em] uppercase">What Is</span>
-              <h2 className="text-4xl md:text-6xl font-cinzel font-bold text-white mt-4 mb-6">
+              <h2 className="text-4xl md:text-6xl font-display font-bold text-white mt-4 mb-6">
                 HACK<span className="text-gradient-gold">GOLD</span> IDEATHON
               </h2>
               <div className="w-32 h-1 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto mb-8" />
@@ -326,7 +319,7 @@ export default function Landing() {
               <motion.div 
                 animate={{ y: [0, -20, 0], rotateZ: [0, 5, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -top-10 -right-10 w-40 h-40 bg-gradient-to-br from-primary to-[#9E7F0D] rounded-full blur-[60px] opacity-30" 
+                className="absolute -top-10 -right-10 w-40 h-40 bg-gradient-to-br from-primary to-secondary rounded-full blur-[60px] opacity-30" 
               />
               <motion.div 
                 animate={{ y: [0, 15, 0] }}
@@ -347,7 +340,7 @@ export default function Landing() {
             viewport={{ once: true }}
           >
             <span className="text-primary text-sm font-bold tracking-[0.3em] uppercase">Your Journey</span>
-            <h2 className="text-4xl md:text-6xl font-cinzel font-bold text-white mt-4 mb-6">
+            <h2 className="text-4xl md:text-6xl font-display font-bold text-white mt-4 mb-6">
               THE <span className="text-gradient-gold">IDEATHON</span> STEPS
             </h2>
             <div className="w-32 h-1 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto" />
@@ -385,7 +378,7 @@ export default function Landing() {
                       
                       <div className={`flex-1 ${i % 2 === 0 ? 'lg:text-right' : ''}`}>
                         <div className="lg:hidden font-orbitron text-primary/60 text-sm mb-2">{step.number}</div>
-                        <h3 className="text-2xl font-cinzel font-bold text-white mb-3">{step.title}</h3>
+                        <h3 className="text-2xl font-display font-bold text-white mb-3">{step.title}</h3>
                         <p className="text-white/60 leading-relaxed mb-4">{step.description}</p>
                         <div className="inline-flex items-center gap-2 text-primary text-sm font-medium">
                           <Calendar className="w-4 h-4" />
@@ -428,7 +421,7 @@ export default function Landing() {
           <div>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-8 leading-tight">
               <span className="font-body">An Experience</span> <br />
-              <span className="font-cinzel text-gradient-gold italic text-3d">Unlike Any Other</span>
+              <span className="font-display text-gradient-gold italic text-3d">Beyond Horizons</span>
             </h2>
             <div className="space-y-8">
               {[
@@ -472,7 +465,7 @@ export default function Landing() {
              <motion.div 
                animate={{ y: [0, -20, 0] }}
                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-               className="absolute -top-10 -right-10 w-40 h-40 bg-gradient-to-br from-primary to-[#9E7F0D] rounded-full blur-[50px] opacity-20" 
+               className="absolute -top-10 -right-10 w-40 h-40 bg-gradient-to-br from-primary to-secondary rounded-full blur-[50px] opacity-20" 
              />
           </div>
         </div>

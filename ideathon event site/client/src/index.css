@@ -6,38 +6,38 @@
 
 :root {
   /* Fonts */
-  --font-display: 'Playfair Display', serif;
+  --font-display: 'Orbitron', sans-serif;
   --font-body: 'Manrope', sans-serif;
 
-  /* Colors - HSL */
-  --background: 0 0% 4%; /* #0A0A0A - Deep Black */
-  --foreground: 42 85% 60%; /* Darker gold */
+  /* Interstellar Palette - Deep Space */
+  --background: 230 25% 4%; /* #06070a - Deep Space Black */
+  --foreground: 210 20% 98%; /* Near White */
   
-  /* Deep Cosmic UI System */
-  --ui-base: 42 75% 18%; /* Deep warm brown */
-  --ui-surface: 40 70% 12%; /* Near-black warm */
-  --ui-accent: 42 85% 35%; /* Darker gold */
-  --ui-highlight: 42 80% 50%; /* Mid gold accent */
+  /* Cosmic UI System */
+  --ui-base: 222 47% 11%; /* Deep Navy */
+  --ui-surface: 222 47% 4%; /* Near Black Navy */
+  --ui-accent: 199 89% 48%; /* Cosmic Blue */
+  --ui-highlight: 262 83% 58%; /* Nebula Purple */
   
-  /* Cosmic Gold Palette */
-  --primary: 42 85% 33%; /* #9E7F0D - Darker Gold */
-  --primary-foreground: 0 0% 8%;
+  /* Interstellar Palette */
+  --primary: 199 89% 48%; /* Cosmic Blue */
+  --primary-foreground: 210 20% 98%;
   
-  --secondary: 0 0% 10%; /* Dark Gray */
-  --secondary-foreground: 48 100% 50%;
+  --secondary: 262 83% 58%; /* Nebula Purple */
+  --secondary-foreground: 210 20% 98%;
   
-  --muted: 0 0% 15%;
-  --muted-foreground: 0 0% 60%;
+  --muted: 215 25% 20%;
+  --muted-foreground: 215 15% 65%;
   
-  --accent: 42 80% 40%; /* Darker Gold Accent */
-  --accent-foreground: 0 0% 100%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 210 20% 98%;
   
   --destructive: 0 84% 60%;
-  --destructive-foreground: 0 0% 98%;
+  --destructive-foreground: 210 20% 98%;
 
-  --border: 42 25% 18%;
-  --input: 42 25% 18%;
-  --ring: 42 85% 33%;
+  --border: 215 25% 15%;
+  --input: 215 25% 15%;
+  --ring: 199 89% 48%;
 
   --radius: 0.5rem;
 }
@@ -50,15 +50,15 @@
     @apply bg-background text-foreground antialiased;
     font-family: var(--font-body);
     background-image: 
-      radial-gradient(circle at 50% 0%, rgba(158, 127, 13, 0.04) 0%, transparent 50%),
-      radial-gradient(circle at 0% 50%, rgba(158, 127, 13, 0.03) 0%, transparent 40%),
-      radial-gradient(circle at 100% 50%, rgba(158, 127, 13, 0.03) 0%, transparent 40%);
+      radial-gradient(circle at 50% 0%, rgba(107, 197, 210, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 0% 50%, rgba(139, 92, 246, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 100% 50%, rgba(107, 197, 210, 0.04) 0%, transparent 40%);
     background-attachment: fixed;
-    color: hsl(42, 20%, 75%);
+    color: hsl(210, 15%, 85%);
   }
   
   p {
-    color: hsl(42, 15%, 68%);
+    color: hsl(210, 10%, 75%);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
   }
   
@@ -66,60 +66,60 @@
     font-family: var(--font-display);
     @apply tracking-tight font-bold;
     background: linear-gradient(135deg, 
-      hsl(42, 80%, 60%) 0%,
-      hsl(42, 85%, 50%) 50%,
-      hsl(42, 75%, 45%) 100%
+      hsl(210, 100%, 98%) 0%,
+      hsl(199, 89% , 70%) 50%,
+      hsl(262, 83%, 70%) 100%
     );
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 0 25px rgba(158, 127, 13, 0.4)) drop-shadow(0 4px 15px rgba(0, 0, 0, 0.9));
+    filter: drop-shadow(0 0 25px rgba(107, 197, 210, 0.3)) drop-shadow(0 4px 15px rgba(0, 0, 0, 0.9));
   }
 }
 
 @layer utilities {
   .text-gradient-gold {
     background: linear-gradient(120deg, 
-      hsl(42, 85%, 55%) 0%,
-      hsl(42, 85%, 45%) 25%,
-      hsl(42, 80%, 40%) 50%,
-      hsl(42, 82%, 43%) 75%,
-      hsl(42, 85%, 50%) 100%
+      hsl(210, 100%, 98%) 0%,
+      hsl(199, 89% , 60%) 25%,
+      hsl(262, 83%, 60%) 50%,
+      hsl(199, 89% , 55%) 75%,
+      hsl(210, 100%, 95%) 100%
     );
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 0 35px rgba(158, 127, 13, 0.6)) drop-shadow(0 4px 20px rgba(0, 0, 0, 0.9));
+    filter: drop-shadow(0 0 35px rgba(107, 197, 210, 0.5)) drop-shadow(0 4px 20px rgba(0, 0, 0, 0.9));
   }
   
   .border-gradient-gold {
-    border-image: linear-gradient(to right, #FFD700, #FFC107, #FFB300) 1;
+    border-image: linear-gradient(to right, #60a5fa, #8b5cf6, #3b82f6) 1;
   }
   
   .glass-panel {
     background: linear-gradient(135deg, 
-      rgba(20, 25, 35, 0.35) 0%,
-      rgba(10, 15, 25, 0.45) 100%
+      rgba(15, 23, 42, 0.4) 0%,
+      rgba(30, 41, 59, 0.2) 100%
     );
     backdrop-filter: blur(25px) saturate(150%);
-    border: 1px solid rgba(158, 127, 13, 0.15);
+    border: 1px solid rgba(148, 163, 184, 0.1);
     box-shadow: 
       0 8px 32px rgba(0, 0, 0, 0.6),
-      0 0 40px rgba(158, 127, 13, 0.12),
-      inset 0 1px 0 rgba(158, 127, 13, 0.15);
+      0 0 40px rgba(107, 197, 210, 0.05),
+      inset 0 1px 0 rgba(255, 255, 255, 0.05);
   }
 
   .glass-gold {
     background: linear-gradient(135deg,
-      rgba(25, 30, 40, 0.4) 0%,
-      rgba(15, 20, 30, 0.5) 100%
+      rgba(15, 23, 42, 0.5) 0%,
+      rgba(30, 41, 59, 0.3) 100%
     );
     backdrop-filter: blur(20px) saturate(140%);
-    border: 1px solid rgba(158, 127, 13, 0.25);
+    border: 1px solid rgba(148, 163, 184, 0.15);
     box-shadow: 
       0 8px 30px rgba(0, 0, 0, 0.7),
-      0 0 35px rgba(158, 127, 13, 0.15),
-      inset 0 1px 2px rgba(158, 127, 13, 0.2);
+      0 0 35px rgba(107, 197, 210, 0.08),
+      inset 0 1px 2px rgba(255, 255, 255, 0.05);
   }
 
   .font-cinzel {
@@ -158,36 +158,34 @@
   /* 3D Text Shadow */
   .text-3d {
     background: linear-gradient(135deg, 
-      hsl(42, 85%, 55%) 0%,
-      hsl(42, 85%, 45%) 50%,
-      hsl(42, 80%, 40%) 100%
+      hsl(210, 100%, 98%) 0%,
+      hsl(199, 89% , 60%) 50%,
+      hsl(262, 83%, 60%) 100%
     );
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     text-shadow: 
-      0 2px 0 rgba(180, 150, 40, 0.8),
-      0 4px 0 rgba(158, 127, 13, 0.6),
-      0 6px 0 rgba(130, 100, 10, 0.4),
-      0 8px 0 rgba(100, 80, 8, 0.3),
+      0 2px 0 rgba(107, 197, 210, 0.4),
+      0 4px 0 rgba(0, 0, 0, 0.6),
       0 10px 25px rgba(0, 0, 0, 0.9),
-      0 0 40px rgba(158, 127, 13, 0.4);
-    filter: drop-shadow(0 0 30px rgba(158, 127, 13, 0.5));
+      0 0 40px rgba(107, 197, 210, 0.2);
+    filter: drop-shadow(0 0 30px rgba(107, 197, 210, 0.3));
   }
 
   /* Glow Pulse */
   @keyframes glow-pulse {
     0%, 100% { 
       box-shadow: 
-        0 0 30px rgba(158, 127, 13, 0.4), 
-        0 0 60px rgba(158, 127, 13, 0.25),
-        inset 0 0 20px rgba(158, 127, 13, 0.1);
+        0 0 30px rgba(107, 197, 210, 0.2), 
+        0 0 60px rgba(107, 197, 210, 0.1),
+        inset 0 0 20px rgba(107, 197, 210, 0.05);
     }
     50% { 
       box-shadow: 
-        0 0 50px rgba(158, 127, 13, 0.6), 
-        0 0 100px rgba(158, 127, 13, 0.4),
-        inset 0 0 30px rgba(158, 127, 13, 0.2);
+        0 0 50px rgba(107, 197, 210, 0.4), 
+        0 0 100px rgba(107, 197, 210, 0.2),
+        inset 0 0 30px rgba(107, 197, 210, 0.1);
     }
   }
 
@@ -219,9 +217,9 @@
   .shimmer-gold {
     background: linear-gradient(
       90deg,
-      rgba(158, 127, 13, 0) 0%,
-      rgba(158, 127, 13, 0.4) 50%,
-      rgba(158, 127, 13, 0) 100%
+      rgba(107, 197, 210, 0) 0%,
+      rgba(139, 92, 246, 0.2) 50%,
+      rgba(107, 197, 210, 0) 100%
     );
     background-size: 200% 100%;
     animation: shimmer 3s infinite;
@@ -230,15 +228,15 @@
   /* Timer Digit Style */
   .timer-digit {
     background: linear-gradient(135deg, 
-      rgba(30, 35, 45, 0.35) 0%, 
-      rgba(15, 20, 30, 0.7) 100%
+      rgba(15, 23, 42, 0.4) 0%, 
+      rgba(30, 41, 59, 0.6) 100%
     );
     backdrop-filter: blur(15px);
-    border: 1px solid rgba(158, 127, 13, 0.35);
+    border: 1px solid rgba(148, 163, 184, 0.2);
     box-shadow: 
       0 15px 50px rgba(0, 0, 0, 0.8),
-      inset 0 1px 2px rgba(158, 127, 13, 0.25),
-      0 0 35px rgba(158, 127, 13, 0.2),
+      inset 0 1px 2px rgba(255, 255, 255, 0.05),
+      0 0 35px rgba(107, 197, 210, 0.1),
       inset 0 -1px 1px rgba(0, 0, 0, 0.5);
   }
 
@@ -252,9 +250,10 @@
     transform: translateY(-10px) rotateX(5deg);
     box-shadow: 
       0 25px 60px rgba(0, 0, 0, 0.7),
-      0 0 45px rgba(158, 127, 13, 0.3),
-      inset 0 1px 2px rgba(158, 127, 13, 0.2);
+      0 0 45px rgba(107, 197, 210, 0.2),
+      inset 0 1px 2px rgba(255, 255, 255, 0.05);
   }
+
 
   /* ============================================
      CINEMATIC INTERSTELLAR ATMOSPHERE SYSTEM
@@ -405,16 +404,16 @@
     border-radius: inherit;
     padding: 1px;
     background: linear-gradient(135deg, 
-      rgba(158, 127, 13, 0.45) 0%,
-      rgba(158, 127, 13, 0.1) 50%,
-      rgba(158, 127, 13, 0.35) 100%
+      rgba(107, 197, 210, 0.4) 0%,
+      rgba(139, 92, 246, 0.1) 50%,
+      rgba(107, 197, 210, 0.3) 100%
     );
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
     opacity: 0.7;
     transition: opacity 0.5s;
-    filter: drop-shadow(0 0 15px rgba(158, 127, 13, 0.3));
+    filter: drop-shadow(0 0 15px rgba(107, 197, 210, 0.2));
   }
 
   .cosmic-card::after {
@@ -423,7 +422,7 @@
     inset: 0;
     border-radius: inherit;
     background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), 
-      rgba(158, 127, 13, 0.15), 
+      rgba(107, 197, 210, 0.1), 
       transparent 40%
     );
     opacity: 0;
@@ -443,25 +442,25 @@
     transform: translateZ(20px) rotateX(2deg) translateY(-8px);
     box-shadow: 
       0 30px 70px rgba(0, 0, 0, 0.8),
-      0 15px 45px rgba(158, 127, 13, 0.25),
-      inset 0 1px 2px rgba(158, 127, 13, 0.25),
-      0 0 50px rgba(158, 127, 13, 0.15);
+      0 15px 45px rgba(107, 197, 210, 0.15),
+      inset 0 1px 2px rgba(255, 255, 255, 0.1),
+      0 0 50px rgba(107, 197, 210, 0.05);
   }
 
   /* Volumetric Button - Deep space button with glow */
   .volumetric-btn {
     @apply relative overflow-hidden;
     background: linear-gradient(135deg, 
-      rgba(25, 30, 40, 0.35) 0%,
-      rgba(15, 20, 30, 0.20) 100%
+      rgba(15, 23, 42, 0.6) 0%,
+      rgba(30, 41, 59, 0.4) 100%
     );
-    border: 1px solid rgba(158, 127, 13, 0.25);
+    border: 1px solid rgba(148, 163, 184, 0.2);
     backdrop-filter: blur(20px) saturate(140%);
     box-shadow: 
       0 6px 25px rgba(0, 0, 0, 0.7),
-      inset 0 1px 0 rgba(158, 127, 13, 0.3),
-      0 0 35px rgba(158, 127, 13, 0.15),
-      0 0 60px rgba(158, 127, 13, 0.08);
+      inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      0 0 35px rgba(107, 197, 210, 0.1),
+      0 0 60px rgba(107, 197, 210, 0.05);
     transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
   }
 
@@ -470,7 +469,7 @@
     position: absolute;
     inset: 0;
     background: linear-gradient(135deg, 
-      rgba(158, 127, 13, 0.25) 0%,
+      rgba(107, 197, 210, 0.2) 0%,
       transparent 50%
     );
     transform: translateX(-100%);
@@ -486,36 +485,37 @@
     backdrop-filter: blur(25px) saturate(160%);
     box-shadow: 
       0 12px 40px rgba(0, 0, 0, 0.8),
-      inset 0 1px 0 rgba(158, 127, 13, 0.4),
-      0 0 50px rgba(158, 127, 13, 0.25),
-      0 0 80px rgba(158, 127, 13, 0.12);
-    border-color: rgba(158, 127, 13, 0.4);
+      inset 0 1px 0 rgba(255, 255, 255, 0.15),
+      0 0 50px rgba(107, 197, 210, 0.2),
+      0 0 80px rgba(107, 197, 210, 0.1);
+    border-color: rgba(107, 197, 210, 0.4);
   }
 
   /* Glowing Text - Cinematic text with depth */
   .glowing-text {
     text-shadow: 
-      0 0 15px rgba(158, 127, 13, 0.6),
-      0 0 30px rgba(158, 127, 13, 0.4),
-      0 0 50px rgba(158, 127, 13, 0.25),
+      0 0 15px rgba(107, 197, 210, 0.4),
+      0 0 30px rgba(107, 197, 210, 0.2),
+      0 0 50px rgba(107, 197, 210, 0.1),
       0 3px 8px rgba(0, 0, 0, 0.7);
   }
 
   .glowing-text:hover {
     text-shadow: 
-      0 0 20px rgba(180, 150, 40, 0.8),
-      0 0 40px rgba(158, 127, 13, 0.6),
-      0 0 70px rgba(158, 127, 13, 0.35),
+      0 0 20px rgba(107, 197, 210, 0.6),
+      0 0 40px rgba(107, 197, 210, 0.4),
+      0 0 70px rgba(107, 197, 210, 0.2),
       0 4px 12px rgba(0, 0, 0, 0.8);
     transition: text-shadow 0.3s;
   }
+
 
   /* Light Refraction Panel */
   .refraction-panel {
     @apply glass-panel relative;
     background: linear-gradient(135deg, 
-      rgba(15, 20, 30, 0.7) 0%,
-      rgba(25, 30, 40, 0.5) 100%
+      rgba(15, 23, 42, 0.7) 0%,
+      rgba(30, 41, 59, 0.5) 100%
     );
     backdrop-filter: blur(30px) saturate(150%);
   }
@@ -529,10 +529,10 @@
     height: 1px;
     background: linear-gradient(90deg, 
       transparent 0%,
-      rgba(158, 127, 13, 0.6) 50%,
+      rgba(107, 197, 210, 0.6) 50%,
       transparent 100%
     );
-    filter: drop-shadow(0 0 8px rgba(158, 127, 13, 0.4));
+    filter: drop-shadow(0 0 8px rgba(107, 197, 210, 0.4));
   }
 
   .refraction-panel::after {
@@ -540,7 +540,7 @@
     position: absolute;
     inset: 0;
     background: radial-gradient(circle at 30% 20%, 
-      rgba(158, 127, 13, 0.08) 0%,
+      rgba(107, 197, 210, 0.08) 0%,
       transparent 60%
     );
     pointer-events: none;
@@ -556,8 +556,8 @@
     position: absolute;
     inset: -35px;
     background: radial-gradient(ellipse at center, 
-      rgba(158, 127, 13, 0.15) 0%,
-      rgba(158, 127, 13, 0.08) 30%,
+      rgba(107, 197, 210, 0.1) 0%,
+      rgba(139, 92, 246, 0.05) 30%,
       transparent 65%
     );
     opacity: 0;
@@ -585,8 +585,8 @@
     height: 120px;
     border-radius: 50%;
     background: radial-gradient(circle, 
-      rgba(158, 127, 13, 0.18) 0%,
-      rgba(158, 127, 13, 0.10) 40%,
+      rgba(107, 197, 210, 0.1) 0%,
+      rgba(139, 92, 246, 0.05) 40%,
       transparent 70%
     );
     pointer-events: none;
