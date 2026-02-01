@@ -12,7 +12,7 @@ export function TrackCard({ track, index }: { track: Track; index: number }) {
       className="group relative cosmic-card"
     >
       <div className="absolute -inset-0.5 bg-gradient-to-b from-primary/50 to-transparent rounded-2xl blur opacity-20 group-hover:opacity-60 transition duration-500"></div>
-      <div className="relative h-full refraction-panel bg-black border border-white/10 rounded-2xl p-8 flex flex-col hover:border-primary/50 transition-colors duration-300">
+      <div className="relative h-full stellar-card p-8 flex flex-col hover:border-primary/50 transition-colors duration-300">
         
         {/* Number Badge */}
         <div className="mb-6 flex items-center justify-between">
@@ -20,8 +20,8 @@ export function TrackCard({ track, index }: { track: Track; index: number }) {
             0{index + 1}
           </span>
           <div className="h-12 w-12 rounded-full border border-white/10 bg-white/5 flex items-center justify-center group-hover:scale-110 group-hover:border-primary/50 transition-all duration-300">
-             {/* Icon Placeholder - In a real app, map icon based on track type */}
-             <div className="w-2 h-2 rounded-full bg-primary shadow-[0_0_10px_currentColor]"></div>
+             {/* Icon Placeholder */}
+             <div className="w-2 h-2 rounded-full bg-primary shadow-[0_0_15px_rgba(107,197,210,0.8)]"></div>
           </div>
         </div>
 

@@ -211,9 +211,9 @@ export function InterstellarBackground() {
 
       // Glow (outer radial gradient)
       const gradient = ctx.createRadialGradient(x, y, 0, x, y, glowRadius);
-      gradient.addColorStop(0, `rgba(255, 240, 200, ${Math.min(1, opacity * 0.8)})`);
-      gradient.addColorStop(0.5, `rgba(255, 220, 150, ${Math.min(1, opacity * 0.3)})`);
-      gradient.addColorStop(1, 'rgba(255, 215, 0, 0)');
+      gradient.addColorStop(0, `rgba(107, 197, 210, ${Math.min(1, opacity * 0.8)})`);
+      gradient.addColorStop(0.5, `rgba(139, 92, 246, ${Math.min(1, opacity * 0.3)})`);
+      gradient.addColorStop(1, 'rgba(107, 197, 210, 0)');
 
       ctx.fillStyle = gradient;
       ctx.beginPath();
@@ -221,7 +221,7 @@ export function InterstellarBackground() {
       ctx.fill();
 
       // Core (bright center)
-      ctx.fillStyle = `rgba(255, 250, 240, ${Math.min(1, opacity)})`;
+      ctx.fillStyle = `rgba(210, 240, 255, ${Math.min(1, opacity)})`;
       ctx.beginPath();
       ctx.arc(x, y, coreSize, 0, Math.PI * 2);
       ctx.fill();
